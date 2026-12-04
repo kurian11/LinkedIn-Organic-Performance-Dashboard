@@ -4,7 +4,7 @@ An Excel dashboard and analysis of a year of organic LinkedIn activity (365 days
 
 `Excel` · `Pivot Tables` · `Slicers` · `Data Cleaning` · `Descriptive Statistics` · `Dashboard Design`
 
-![Dashboard](dashboard(1).png)
+![Dashboard](dashboard (1).png)
 
 ## The problem
 
@@ -41,7 +41,7 @@ Microsoft Excel — data cleaning, pivot tables, `SUMIFS`/`AVERAGEIFS`, `INDEX`/
 | File | What it is |
 |---|---|
 | `dashboard.png` | The one-page dashboard view |
-| [LinkedIn_Organic_Analysis.xlsx.xlsx](LinkedIn_Organic_Analysis.xlsx.xlsx) | The full analysis workbook — click to download |
+| [LinkedIn_Organic_Analysis.xlsx](LinkedIn_Organic_Analysis.xlsx) | The full analysis workbook — click to download |
 
 ---
 *Organic LinkedIn data, Jul 2025 – Jul 2026. Figures from the cleaned analysis workbook; projected gains are estimates.*
