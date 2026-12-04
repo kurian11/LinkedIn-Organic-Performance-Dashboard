@@ -44,4 +44,4 @@ Microsoft Excel — data cleaning, pivot tables, `SUMIFS`/`AVERAGEIFS`, `INDEX`/
 | [LinkedIn_Organic_Analysis.xlsx](LinkedIn_Organic_Analysis.xlsx) | The full analysis workbook — click to download |
 
 ---
-*Organic LinkedIn data, Jul 2025 – Jul 2026. Figures from the cleaned analysis workbook; projected gains are estimates.*
+
