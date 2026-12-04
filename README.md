@@ -4,7 +4,7 @@ An Excel dashboard and analysis of a year of organic LinkedIn activity (365 days
 
 `Excel` · `Pivot Tables` · `Slicers` · `Data Cleaning` · `Descriptive Statistics` · `Dashboard Design`
 
-![Dashboard](dashboard_(1).png)
+![Dashboard](Dashboard.png)
 
 ## The problem
 
